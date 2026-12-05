@@ -74,7 +74,7 @@ libattr                              2.5.2-r2          apk
 libavif                              1.4.1-r0          apk             
 libbsd                               0.12.2-r0         apk             
 libbz2                               1.0.8-r6          apk             
-libcrypto3                           3.5.9-r1          apk             
+libcrypto3                           3.5.10-r0         apk             
 libcurl                              8.23.0-r0         apk             
 libdav1d                             1.5.3-r0          apk             
 libedit                              20260508.3.1-r1   apk             
@@ -93,7 +93,7 @@ libpsl                               0.21.5-r3         apk
 libsasl                              2.1.28-r9         apk             
 libsharpyuv                          1.6.0-r0          apk             
 libsm                                1.2.6-r0          apk             
-libssl3                              3.5.9-r1          apk             
+libssl3                              3.5.10-r0         apk             
 libstdc++                            15.2.0-r5         apk             
 libunistring                         1.4.2-r0          apk             
 libuuid                              2.42.3-r1         apk             
@@ -129,12 +129,12 @@ nelmio/api-doc-bundle                v5.14.0           php-composer
 nelmio/cors-bundle                   2.6.1             php-composer    
 netcat-openbsd                       1.234.1-r0        apk             
 nghttp2-libs                         1.70.0-r0         apk             
-nginx                                1.30.8-r0         apk             
+nginx                                1.30.8-r1         apk             
 nikic/php-parser                     v5.9.0            php-composer    
 onelogin/php-saml                    4.6.0             php-composer    
 oniguruma                            6.9.10-r0         apk             
 openspout/openspout                  v4.28.5           php-composer    
-openssl                              3.5.9-r1          apk             
+openssl                              3.5.10-r0         apk             
 pagerfanta/pagerfanta                v4.11.0           php-composer    
 paragonie/constant_time_encoding     v2.8.2            php-composer    
 paragonie/random_compat              v9.99.100         php-composer    
@@ -195,7 +195,7 @@ scheb/2fa-bundle                     v6.13.1           php-composer
 scheb/2fa-totp                       v6.13.1           php-composer    
 setasign/fpdf                        1.9.0             php-composer    
 setasign/fpdi                        v2.6.10           php-composer    
-shadow                               4.18.0-r1         apk             
+shadow                               4.20.4-r0         apk             
 skalibs-libs                         2.15.0.0-r0       apk             
 smalot/pdfparser                     v2.13.1           php-composer    
 spomky-labs/otphp                    11.5.1            php-composer    
@@ -273,4 +273,4 @@ willdurand/negotiation               3.1.0             php-composer
 xz-libs                              5.8.4-r0          apk             
 zircote/swagger-php                  7.11.0            php-composer    
 zlib                                 1.4-r0            apk             
-zstd-libs                            1.5.7-r2          apk             
+zstd-libs                            1.6.0-r1          apk             
